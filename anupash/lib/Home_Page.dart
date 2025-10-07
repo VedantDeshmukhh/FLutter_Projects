@@ -210,7 +210,7 @@ class _HomePageState extends State<HomePage> {
                         children: [
                           Image.asset(
                             'assets/logo/Anupash_Logoo.png',
-                            height: 40,
+                             height: 40,
                             width: 40,
                             fit: BoxFit.contain,
                           ),
