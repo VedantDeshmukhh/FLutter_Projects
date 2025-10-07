@@ -11,7 +11,7 @@ class SplashPage extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Image.asset('assets/barber.png', height: 180), // optional logo
+            Image.asset('assets/images/img.png', height: 180), // optional logo
             const SizedBox(height: 20),
             const Text('BARBER SHOP',
                 style: TextStyle(fontSize: 28, fontWeight: FontWeight.bold)),
