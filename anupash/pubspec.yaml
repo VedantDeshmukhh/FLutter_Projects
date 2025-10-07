@@ -1,0 +1,47 @@
+name: anupash
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.3.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_native_splash: ^2.4.6
+  icons_plus: ^5.0.0
+  image_picker: ^1.2.0
+  permission_handler: ^12.0.1
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/logo/
+    - assets/cows/
+    - assets/buffalos/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo/Anupash_Logoo.png"
+  adaptive_icon_foreground: "assets/logo/Anupash_Logoo.png"
+  adaptive_icon_background: "#ffffff"
+
+flutter_native_splash:
+  background_image: assets/images/Cow_splash.jpg
+  image: assets/logo/Anupash_Logoo.png
+  android: true
+  ios: true
+  fullscreen: true
